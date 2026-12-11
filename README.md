@@ -1,5 +1,7 @@
 # Projetos Big Data com PySpark — Nota Máxima 100/100
 
+![Banner do projeto Big Data com PySpark](imagens/banner-bigdata.png)
+
 Projeto acadêmico desenvolvido na disciplina de Projetos Big Data da UNINTER, utilizando PySpark para processamento distribuído de dados.
 
 **Aluno:** Giliard Gomes Martins — RU4410793  
@@ -55,6 +57,7 @@ big-data-pyspark/
 ├── pratica01.py
 ├── pratica02.py
 ├── imagens/
+│   └── banner-bigdata.png
 └── .gitignore
 ```
 
